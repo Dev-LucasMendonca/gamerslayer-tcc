@@ -1,0 +1,11 @@
+# Ignorar tudo dentro de Documentos
+Documentos/*
+
+# Permitir a própria pasta
+!Documentos/
+
+# Permitir arquivos e pastas específicas
+!Documentos/Artigo TCC (Lucas Mendonça).pdf
+!Documentos/Banner TCC.pdf
+!Documentos/Telas_app/
+!Documentos/Telas_app/**
